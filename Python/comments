@@ -1,0 +1,39 @@
+Types of comments in Python
+1. Single‑line comments
+Start with # and continue until the end of the line.
+
+python
+# This is a single-line comment
+x = 10  # Assign 10 to variable x
+2. Multi‑line comments (convention)
+Python doesn’t have a dedicated multi‑line comment syntax.
+
+Developers usually use multiple # lines or triple‑quoted strings (""" ... """) that aren’t assigned to a variable.
+
+python
+# This is line one
+# This is line two
+# This is line three
+
+"""
+This is a multi-line comment
+using triple quotes.
+It won’t be executed.
+"""
+3. Docstrings (special case)
+Triple‑quoted strings placed at the start of a function, class, or module.
+
+Used for documentation, not general comments.
+
+python
+def add(a, b):
+    """This function adds two numbers."""
+    return a + b
+⚡ Best Practices
+Keep comments concise and relevant.
+
+Don’t repeat the obvious (e.g., x = 10 # assign 10 is redundant).
+
+Use docstrings for functions/classes, # for inline notes.
+
+Update comments when code changes—outdated comments are worse than none.

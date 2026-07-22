@@ -1,0 +1,234 @@
+🔄 Types of Loops in Python
+1. For Loop
+Used when you know the sequence or range of values to iterate over.
+
+python
+# Iterate through a list
+languages = ['Python', 'Java', 'C++']
+for lang in languages:
+    print(lang)
+
+# Iterate through a range of numbers
+for i in range(1, 6):
+    print(i)
+➡ Output:
+
+Code
+Python
+Java
+C++
+1
+2
+3
+4
+5
+2. While Loop
+Runs until a condition becomes false.
+
+python
+count = 1
+while count <= 5:
+    print(count)
+    count += 1
+➡ Output:
+
+Code
+1
+2
+3
+4
+5
+3. Loop Control Statements
+break → exits the loop immediately.
+
+continue → skips the current iteration and moves to the next.
+
+else with loops → runs only if the loop completes without break.
+
+python
+# Using break
+for num in range(1, 10):
+    if num == 5:
+        break
+    print(num)
+
+# Using continue
+for num in range(1, 6):
+    if num == 3:
+        continue
+    print(num)
+
+# Using else
+for num in range(1, 4):
+    print(num)
+else:
+    print("Loop finished successfully")
+📌 Advanced Looping Techniques
+enumerate() → Get index + value while looping.
+
+python
+words = ['The', 'Big', 'Bang']
+for index, value in enumerate(words):
+    print(index, value)
+zip() → Loop through multiple sequences in parallel.
+
+python
+names = ['Leo', 'Kendall']
+ages = [24, 27]
+for name, age in zip(names, ages):
+    print(f"Name: {name}, Age: {age}")
+items() → Loop through dictionary keys and values.
+
+python
+p1 = {'Washington': 'First', 'Lincoln': 'Emancipator'}
+for name, title in p1.items():
+    print(name, title)
+⚠️ Common Mistakes
+Forgetting indentation → causes IndentationError.
+
+Infinite loops → forgetting to update the condition in while.
+
+Modifying a list while iterating → can cause unexpected behavior.
+
+range function
+a = list(range(1,12,2))  ### 12 excluded
+print (a)
+
+ ## Nested loop
+for i in range(1,3):
+   for j in range(2,4):
+       print(f'{i},{j}')
+
+1,2
+1,3
+2,2
+2,3    
+
+for num in range(1,10,1):
+    if num == 5:
+        break  # stop /break here
+    print(num)
+
+
+for num in range(1,10,1):
+    if num == 3:
+        continue  # exclude/skip
+    print(num)
+
+for num in range(1,10,1):
+    if num == 3:
+        pass  # just ingone condition, continue with print action
+    print(num)
+
+
+for num in range(1,11):
+     if num % 2 == 0:
+        print('number is even', num)
+     else:
+         print('number is odd', num)
+    
+
+start = int(input('enter start = '))
+stop = int(input('enter stop = '))
+
+skip = int(input('number we want to skip = '))
+
+for i in range(start, stop):
+    if i == skip:
+      continue
+    print(i)
+
+
+a = 'ASHISH'
+print (a[-4])  # negative indexing start from reverse/back (right --> left) and start with value -1 and so on
+print (a[3])   # ppositive indexing start from start (left --> right) and start with value 0
+
+
+strings have 3 characteristics
+1- immutable
+2- indexed
+3- iterable
+
+language = 'PYTHON'
+for i in language:
+    print(i)
+
+#len() integer
+str = "python is the king"
+print(len(str))
+
+password = "123456"
+
+if len(password) > 5:
+    print('login is successfull')
+
+else:
+    print('length is too short or <5')
+
+#### string slicing
+string[start:stop:step]
+start = 0
+stop = 4, exclusive 3,2
+step - 1 2 3 (intarval)
+
+text = "this is python the king of AI"
+print(text[1:5:1])
+
+
+text = "thisispythonthekingofAI"
+print(text[1:9:3])
+
+text = "this is python the king of AI"
+print(text[::])
+
+text = "this is python the king of AI"
+print(text[::-1])
+
+*************** string concatinate (only string to string)
+
+first_name = "Ashish"
+last_name = "Jaiswal"
+print('Hi', first_name + last_name)
+
+********* membership operator (in, not in)
+text = "python is the king"
+print("king" in text)  # return output as True & false
+print("java" not in text)
+print("king" not in text)
+
+************ string lower/upper case
+str = 'THIS IS PYTHON'
+print(str.lower())
+
+str = 'This is Python'
+print(str.upper())
+
+str = 'This is Python'.lower()
+print(str)
+
+str = 'This is Python'.lower()
+print(str)
+
+str = input('enter you name ').lower()
+print(str)
+
+#### captitalise/title **********
+
+str = 'this is python'.capitalize()
+print(str) # make first character capital
+
+str = 'this is python'.title()
+print(str)    # make first character of all string capiltal
+
+
+*********** swapcase 
+
+str = 'This is Python'.swapcase()
+print(str)    # just reverse the character if capital change that to lower and vice-versa
+
+************* Find/replace method
+text = "python programming"
+print(text.find("n"))  # print the index of first occurence of respective alpahbet or string
+
+text = "python programming"
+print(text.replace("python","JAVA"))

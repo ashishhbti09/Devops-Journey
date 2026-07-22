@@ -1,0 +1,46 @@
+Variables never start with a number
+Never use a specific symbols exclude (_)
+Never use space in between multi characters variable name
+
+In Python, a variable definition (or assignment) means binding a name to a value in memory. 
+The syntax is straightforward:
+
+python
+# Defining variables
+x = 10          # integer
+name = "Ashish" # string
+pi = 3.14159    # float
+is_ready = True # boolean
+
+🔑 Key Rules for Python Variables
+Dynamic typing: You don’t declare types explicitly; Python infers them from the value.
+
+Reassignment: Variables can be reassigned to different types:
+
+python
+x = 10
+x = "ten"   # now x is a string
+Case sensitivity: Name and name are different variables.
+
+Naming rules:
+
+Must start with a letter or underscore (_).
+
+Can contain letters, digits, and underscores.
+
+Cannot use reserved keywords (for, class, if, etc.).
+
+📦 Special Notes
+Multiple assignment:
+
+python
+a, b, c = 1, 2, 3
+Same value to multiple variables:
+
+python
+x = y = z = 0
+Mutable vs Immutable:
+
+Lists, dicts, sets → mutable (can change contents).
+
+Strings, ints, floats, tuples → immutable (cannot change contents directly).
