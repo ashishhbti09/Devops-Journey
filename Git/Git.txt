@@ -1,0 +1,202 @@
+**Here’s a complete Git and GitHub command reference you can use daily — from setup and commits to branching, remotes, stashing, and GitHub CLI workflows. This covers nearly all commands you’ll need for real-world projects.**
+
+---
+
+## ⚙️ Setup & Configuration
+- **Set global username/email**
+  ```bash
+  git config --global user.name "Ashish"
+  git config --global user.email "ashish@example.com"
+  ```
+- **View config**
+  ```bash
+  git config --list
+  ```
+
+---
+
+## 📂 Repository Management
+- **Initialize repo**
+  ```bash
+  git init
+  ```
+- **Clone repo**
+  ```bash
+  git clone <url>
+  ```
+- **View status**
+  ```bash
+  git status
+  ```
+
+---
+
+## 📝 Staging & Committing
+- **Stage file(s)**
+  ```bash
+  git add <file>
+  git add .
+  ```
+- **Commit**
+  ```bash
+  git commit -m "message"
+  git commit -am "message"   # add + commit tracked files
+  ```
+- **Amend last commit**
+  ```bash
+  git commit --amend
+  ```
+
+---
+
+## 🌱 Branching
+- **List branches**
+  ```bash
+  git branch
+  ```
+- **Create branch**
+  ```bash
+  git branch <name>
+  ```
+- **Switch branch**
+  ```bash
+  git switch <name>
+  git checkout <name>
+  ```
+- **Create + switch**
+  ```bash
+  git checkout -b <name>
+  ```
+- **Delete branch**
+  ```bash
+  git branch -d <name>
+  git branch -D <name>   # force
+  ```
+- **Rename branch**
+  ```bash
+  git branch -m new-name
+  ```
+
+---
+
+## 🔄 Merging & Rebasing
+- **Merge**
+  ```bash
+  git merge <branch>
+  ```
+- **Rebase**
+  ```bash
+  git rebase <branch>
+  git rebase -i HEAD~3   # interactive
+  ```
+- **Cherry-pick commit**
+  ```bash
+  git cherry-pick <commit>
+  ```
+
+---
+
+## 🌍 Remotes & GitHub
+- **Add remote**
+  ```bash
+  git remote add origin <url>
+  ```
+- **View remotes**
+  ```bash
+  git remote -v
+  ```
+- **Push branch**
+  ```bash
+  git push -u origin <branch>
+  ```
+- **Pull changes**
+  ```bash
+  git pull
+  ```
+- **Delete remote branch**
+  ```bash
+  git push origin --delete <branch>
+  ```
+
+---
+
+## 📦 Stashing
+- **Stash changes**
+  ```bash
+  git stash
+  git stash push -m "msg"
+  ```
+- **List stashes**
+  ```bash
+  git stash list
+  ```
+- **Apply stash**
+  ```bash
+  git stash pop
+  git stash apply stash@{0}
+  ```
+
+---
+
+## 📊 Logs & Diffs
+- **View history**
+  ```bash
+  git log --oneline --graph --decorate --all
+  ```
+- **Show commit**
+  ```bash
+  git show <commit>
+  ```
+- **Diff changes**
+  ```bash
+  git diff
+  git diff --staged
+  ```
+
+---
+
+## 🧹 Undo & Cleanup
+- **Unstage file**
+  ```bash
+  git reset HEAD <file>
+  ```
+- **Undo commit (keep changes)**
+  ```bash
+  git reset --soft HEAD~1
+  ```
+- **Hard reset**
+  ```bash
+  git reset --hard HEAD~1
+  ```
+- **Revert commit**
+  ```bash
+  git revert <commit>
+  ```
+- **Clean untracked files**
+  ```bash
+  git clean -fd
+  ```
+
+---
+
+## 🛠️ GitHub CLI (gh)
+- **Authenticate**
+  ```bash
+  gh auth login
+  ```
+- **Repo management**
+  ```bash
+  gh repo create
+  gh repo clone <user/repo>
+  gh repo view
+  ```
+- **Pull requests**
+  ```bash
+  gh pr create
+  gh pr list
+  gh pr view
+  gh pr merge
+  gh pr checkout <number>
+  ```
+
+---
